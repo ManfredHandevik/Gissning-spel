@@ -1,0 +1,14 @@
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\bin\Debug\net9.0\Gissning-spel.exe
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\bin\Debug\net9.0\Gissning-spel.deps.json
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\bin\Debug\net9.0\Gissning-spel.runtimeconfig.json
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\bin\Debug\net9.0\Gissning-spel.dll
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\bin\Debug\net9.0\Gissning-spel.pdb
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\Gissning-spel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\Gissning-spel.AssemblyInfoInputs.cache
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\Gissning-spel.AssemblyInfo.cs
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\Gissning-spel.csproj.CoreCompileInputs.cache
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\Gissning-spel.dll
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\refint\Gissning-spel.dll
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\Gissning-spel.pdb
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\Gissning-spel.genruntimeconfig.cache
+C:\Programmering\Standard-Första-Uppgift\Gissning-spel\obj\Debug\net9.0\ref\Gissning-spel.dll
